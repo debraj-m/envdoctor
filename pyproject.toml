@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 authors = [{ name = "Debraj Mukherjee" }]
-keywords = ["cli", "developer-tools", "open-source", "automation"]
+keywords = ["cli", "developer-tools", "doctor", "environment", "setup", "devops"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Environment :: Console",
